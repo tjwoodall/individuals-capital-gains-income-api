@@ -17,6 +17,7 @@
     "losses": {"$ref": "../../capital_gains_other_definitions.json#/definitions/losses2526"},
     "adjustments": {"$ref": "../../capital_gains_other_definitions.json#/definitions/adjustments2627"},
     "lifetimeAllowance": {"$ref": "../../capital_gains_other_definitions.json#/definitions/lifetimeAllowance"}
+    
   },
   "required": [
     "submittedOn"
