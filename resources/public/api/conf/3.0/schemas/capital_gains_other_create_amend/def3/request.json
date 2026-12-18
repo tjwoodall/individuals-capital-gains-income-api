@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-04/schema#",
-  "title": "TY 2026-27 onwards [Test Only]",
+  "title": "TY 2026-27 onwards ",
   "type": "object",
   "properties": {
     "cryptoassets": {
@@ -27,6 +27,10 @@
     "lifetimeAllowance": {
       "$ref": "../../capital_gains_other_definitions.json#/definitions/lifetimeAllowance"
     }
+    
+      ,"supplementaryInformation": {
+        "$ref": "../../capital_gains_other_definitions.json#/definitions/supplementaryInformation"
+      }
     
   }
 }

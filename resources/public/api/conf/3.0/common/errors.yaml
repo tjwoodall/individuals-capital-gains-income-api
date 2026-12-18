@@ -214,8 +214,7 @@ components:
         message: The provided customer reference is invalid
 
     formatSupplementaryInformation:
-      description: |
-        The format of the supplied supplementaryInformation is not valid.
+      description: The format of the supplied supplementaryInformation is not valid.
       value:
         code: FORMAT_SUPPLEMENTARY_INFORMATION
         message: The provided supplementaryInformation is invalid
