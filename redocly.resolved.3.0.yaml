@@ -427,7 +427,7 @@ paths:
                       - customerAddedDisposals
                     additionalProperties: false
                   - $schema: http://json-schema.org/draft-04/schema#
-                    title: TY 2026-27 onwards [Test Only]
+                    title: 'TY 2026-27 onwards '
                     type: object
                     properties:
                       customerAddedDisposals:
@@ -839,7 +839,7 @@ paths:
                   required:
                     - disposals
                 - $schema: http://json-schema.org/draft-04/schema#
-                  title: TY 2026-27 onwards [Test Only]
+                  title: 'TY 2026-27 onwards '
                   type: object
                   properties:
                     disposals:
@@ -3589,7 +3589,7 @@ paths:
                           adjustmentAmount:
                             type: number
                             description: |-
-                              The amount of included adjustments to increase the Capital Gains Tax payable. [Test Only] Negative values are not supported in production.
+                              The amount of included adjustments to increase the Capital Gains Tax payable.
 
                               The value must be between -99999999999.99 and 99999999999.99 up to 2 decimal places.
                             example: 1999.99
@@ -3623,7 +3623,7 @@ paths:
                     required:
                       - submittedOn
                   - $schema: http://json-schema.org/draft-04/schema#
-                    title: TY 2026-27 onwards [Test Only]
+                    title: 'TY 2026-27 onwards '
                     type: object
                     properties:
                       submittedOn:
@@ -4309,6 +4309,11 @@ paths:
                         type: object
                         description: Object containing the total lifetime allowance of Business Asset Disposal Relief and Investors' Relief claimed to date.
                         properties: *ref_33
+                      supplementaryInformation:
+                        type: string
+                        description: '[Test only] Additional information relating to Capital Gains Tax (CGT), including justifications for relief codes. Must not be empty or contain only whitespace.'
+                        example: Additional information relating to the disposal of an asset and the justification for the relief code applied.
+                        pattern: ^[A-Za-z0-9 &'"()*,\-./@£]{1,20480}$
                     required:
                       - submittedOn
               examples:
@@ -4556,7 +4561,7 @@ paths:
                       description: Object containing the total lifetime allowance of Business Asset Disposal Relief and Investors' Relief claimed to date.
                       properties: *ref_33
                 - $schema: http://json-schema.org/draft-04/schema#
-                  title: TY 2026-27 onwards [Test Only]
+                  title: 'TY 2026-27 onwards '
                   type: object
                   properties:
                     cryptoassets:
@@ -4591,6 +4596,11 @@ paths:
                       type: object
                       description: Object containing the total lifetime allowance of Business Asset Disposal Relief and Investors' Relief claimed to date.
                       properties: *ref_33
+                    supplementaryInformation:
+                      type: string
+                      description: '[Test only] Additional information relating to Capital Gains Tax (CGT), including justifications for relief codes. Must not be empty or contain only whitespace.'
+                      example: Additional information relating to the disposal of an asset and the justification for the relief code applied.
+                      pattern: ^[A-Za-z0-9 &'"()*,\-./@£]{1,20480}$
             examples:
               TY 2024-25 or before:
                 value:
@@ -4672,6 +4682,11 @@ paths:
                 FORMAT_CLAIM_OR_ELECTION_CODES:
                   description: The format of the supplied claimOrElectionCodes value is invalid.
                   value: *ref_46
+                FORMAT_SUPPLEMENTARY_INFORMATION:
+                  description: The format of the supplied supplementaryInformation is not valid.
+                  value:
+                    code: FORMAT_SUPPLEMENTARY_INFORMATION
+                    message: The provided supplementaryInformation is invalid
                 RULE_TAX_YEAR_RANGE_INVALID:
                   description: Tax year range invalid. A tax year range of one year is required
                   value: *ref_16
